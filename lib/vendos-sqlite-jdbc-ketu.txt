@@ -1,0 +1,1 @@
+Vendos ketu skedarin sqlite-jdbc-3.41.2.2.jar
